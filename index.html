@@ -3,25 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RadiantAI — Enterprise Brain for All Industry</title>
-    <meta name="description" content="RadiantAI builds the Enterprise Brain — orchestrating intelligent AI agents and LLMs to redefine productivity and automate the future of work for every industry.">
+    <title>Radiant AI Techserve — AI-Powered IT Solutions & Enterprise Brain</title>
+    <meta name="description" content="Radiant AI Techserve Private Limited delivers cutting-edge IT services including Cloud Computing, Web & Mobile Development, AI/ML Solutions, and our flagship Enterprise Brain platform.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-circle"></div>
+            <span class="preloader-text">Radiant AI</span>
+        </div>
+    </div>
+
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="container nav-container">
             <a href="#" class="logo">
-                <img src="assets/logo.png" alt="RadiantAI Logo" class="logo-img">
+                <img src="assets/logo.jpg" alt="Radiant AI Techserve" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-name">Radiant<span class="highlight">AI</span></span>
+                    <span class="logo-tagline">Techserve</span>
+                </div>
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
-                <li><a href="#capabilities">Capabilities</a></li>
-                <li><a href="#orchestration">Orchestration</a></li>
-                <li><a href="#impact">Impact</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#enterprise-brain">Enterprise Brain</a></li>
+                <li><a href="#technologies">Technologies</a></li>
+                <li><a href="#industries">Industries</a></li>
                 <li><a href="#contact" class="btn btn-nav">Get in Touch</a></li>
             </ul>
             <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
@@ -34,24 +47,40 @@
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-bg-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-gradient-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
         </div>
         <div class="container hero-content">
-            <img src="assets/logo.png" alt="RadiantAI - Enterprise Brain" class="hero-logo">
-            <div class="hero-badge">Agentic AI Orchestration • Enterprise Knowledge</div>
-            <h1>ENTERPRISE <span class="highlight">BRAIN</span></h1>
-            <p class="hero-subtitle">Orchestrating intelligent AI agents and LLMs to redefine productivity and automate the future of work — for every industry.</p>
-            <div class="hero-cta">
-                <a href="#contact" class="btn btn-primary">Build Your Enterprise Brain</a>
-                <a href="#capabilities" class="btn btn-outline">Explore Capabilities</a>
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                AI-Powered IT Solutions • Enterprise Intelligence
             </div>
+            <h1>
+                <span class="hero-line">Transforming Business</span>
+                <span class="hero-line">with <span class="gradient-text">Intelligent</span></span>
+                <span class="hero-line">Technology</span>
+            </h1>
+            <p class="hero-subtitle">From cloud infrastructure to AI-driven enterprise solutions — we architect, build, and scale technology that empowers your business to lead in the digital era.</p>
+            <div class="hero-cta">
+                <a href="#services" class="btn btn-primary">
+                    <span>Explore Our Services</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#enterprise-brain" class="btn btn-glass">
+                    <span>Enterprise Brain</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                </a>
+            </div>
+
         </div>
         <div class="hero-scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
             <span>Scroll to explore</span>
-            <div class="scroll-arrow"></div>
         </div>
     </section>
 
@@ -60,221 +89,421 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">WHO WE ARE</span>
-                <h2>Building the Enterprise Brain</h2>
+                <h2>Driving Innovation Through<br><span class="gradient-text">AI & Technology</span></h2>
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <p class="about-lead">RadiantAI Private Limited is an agentic AI company building the <strong>Enterprise Brain</strong> — a single, intelligent layer that sits across every document, workflow, and system in an organisation.</p>
-                    <p>Instead of teams switching between tools and chasing scattered files, the Enterprise Brain unifies knowledge and puts specialised AI agents to work, so people spend their time on judgement and strategy instead of search and re-entry.</p>
-                    <p>We work with every industry — engineering, construction, healthcare, finance, and beyond — wherever large volumes of documents, drawings, and data need to become searchable, verifiable, and actionable.</p>
-                </div>
-                <div class="about-pillars">
-                    <div class="pillar">
-                        <div class="pillar-number">01</div>
-                        <h3>Unified Knowledge</h3>
-                        <p>Every file format, every language, one searchable corpus — with exact citations back to the source page.</p>
-                    </div>
-                    <div class="pillar">
-                        <div class="pillar-number">02</div>
-                        <h3>Agentic Orchestration</h3>
-                        <p>Specialised AI agents plan, retrieve, validate, and act across systems — coordinated automatically, end to end.</p>
-                    </div>
-                    <div class="pillar">
-                        <div class="pillar-number">03</div>
-                        <h3>Enterprise-Grade Trust</h3>
-                        <p>Automated contradiction detection and full traceability keep the Enterprise Brain accurate and auditable.</p>
-                    </div>
-                </div>
-            </div>
-            <blockquote class="about-quote">
-                "The Enterprise Brain is the single source of truth — scaling intelligence across the entire organisation with zero manual friction."
-            </blockquote>
-        </div>
-    </section>
-
-    <!-- Capabilities Section -->
-    <section class="section capabilities" id="capabilities">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">WHAT THE BRAIN CAN DO TODAY</span>
-                <h2>Current Capabilities Overview</h2>
-                <p class="section-desc">Four core engines already live inside the Enterprise Brain, working together on every document that enters the system.</p>
-            </div>
-            <div class="capabilities-grid">
-                <div class="capability-card">
-                    <div class="capability-icon">🔍</div>
-                    <h3>Intelligent Search</h3>
-                    <p>Deep search across the entire corpus with exact citations linked to source documents — pinpointing page numbers and highlighting the relevant sections.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="capability-icon">📂</div>
-                    <h3>File Observations</h3>
-                    <p>Analyses uploaded files in real time, extracts key observations, and presents structured insights — so teams can act on what matters without reading every page.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="capability-icon">📁</div>
-                    <h3>Universal File Support</h3>
-                    <p>All file types are supported — regardless of format, the Enterprise Brain ingests, indexes, and makes every document searchable and actionable.</p>
-                </div>
-                <div class="capability-card">
-                    <div class="capability-icon">🌐</div>
-                    <h3>Multilingual Transcription</h3>
-                    <p>Transcription across all supported file types with multilingual coverage out of the box, feeding into one unified, searchable output.</p>
-                </div>
-            </div>
-            <div class="capabilities-note">
-                <p>Every capability shares the same foundation — the Enterprise Brain's unified knowledge layer — so <strong>search, validation, and transcription stay perfectly in sync</strong> as new documents are added.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Orchestration Section -->
-    <section class="section orchestration" id="orchestration">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">THE CONDUCTOR LAYER</span>
-                <h2>Intelligent AI Agent Orchestration</h2>
-                <p class="section-desc">Orchestration acts as the conductor, managing specialised LLM agents that execute complex, multi-step tasks autonomously.</p>
-            </div>
-            <div class="orchestration-visual">
-                <div class="conductor-diagram">
-                    <div class="agent-node agent-retrieval">
-                        <span class="agent-label">R</span>
-                        <span class="agent-name">Retrieval</span>
-                    </div>
-                    <div class="agent-node agent-validation">
-                        <span class="agent-label">V</span>
-                        <span class="agent-name">Validation</span>
-                    </div>
-                    <div class="agent-node agent-search">
-                        <span class="agent-label">S</span>
-                        <span class="agent-name">Search</span>
-                    </div>
-                    <div class="conductor-core">
-                        <span>CONDUCTOR</span>
-                        <small>Orchestration</small>
-                    </div>
-                    <div class="agent-node agent-transcribe">
-                        <span class="agent-label">T</span>
-                        <span class="agent-name">Transcribe</span>
-                    </div>
-                    <div class="agent-node agent-health">
-                        <span class="agent-label">H</span>
-                        <span class="agent-name">Health Check</span>
-                    </div>
-                    <div class="agent-node agent-decision">
-                        <span class="agent-label">D</span>
-                        <span class="agent-name">Decision</span>
+                    <p class="about-lead"><strong>Radiant AI Techserve Private Limited</strong> is a next-generation technology company that combines artificial intelligence with full-stack IT services to deliver transformative digital solutions.</p>
+                    <p>We bring together domain experts, AI researchers, and seasoned engineers to help enterprises modernize their infrastructure, build intelligent applications, and unlock the power of their data. From startups to large enterprises, we partner with organizations across industries to turn complex challenges into elegant, scalable solutions.</p>
+                    <p>Our flagship product — the <strong>Enterprise Brain</strong> — represents the pinnacle of our AI expertise, orchestrating intelligent agents across your entire organization's knowledge base.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <span>Industry-proven methodologies</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <span>End-to-end digital transformation</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <span>AI-first approach to problem solving</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <span>Dedicated support & maintenance</span>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="orchestration-features">
-                <div class="orch-feature">
-                    <div class="orch-feature-num">1</div>
-                    <div>
-                        <h4>Dynamic Workflow Automation</h4>
-                        <p>The conductor breaks a request into steps and assigns each to the right specialised agent automatically.</p>
-                    </div>
-                </div>
-                <div class="orch-feature">
-                    <div class="orch-feature-num">2</div>
-                    <div>
-                        <h4>Faster Data Retrieval & Validation</h4>
-                        <p>Agents pull, cross-check, and validate data in parallel — cutting the process time of manual documentation work.</p>
-                    </div>
-                </div>
-                <div class="orch-feature">
-                    <div class="orch-feature-num">3</div>
-                    <div>
-                        <h4>Seamless System Integration</h4>
-                        <p>Works across legacy systems and modern APIs alike, so orchestration fits into the tools already in place.</p>
-                    </div>
-                </div>
-                <div class="orch-feature">
-                    <div class="orch-feature-num">4</div>
-                    <div>
-                        <h4>Context-Shared Decisioning</h4>
-                        <p>Every agent shares context with the others, so the final decision reflects the full picture — not a partial view.</p>
+                <div class="about-visual">
+                    <div class="about-card-stack">
+                        <div class="about-card ac-1">
+                            <div class="ac-icon">🧠</div>
+                            <h4>AI & Machine Learning</h4>
+                            <p>Custom AI solutions powered by cutting-edge research</p>
+                        </div>
+                        <div class="about-card ac-2">
+                            <div class="ac-icon">☁️</div>
+                            <h4>Cloud Architecture</h4>
+                            <p>Scalable, secure cloud infrastructure design</p>
+                        </div>
+                        <div class="about-card ac-3">
+                            <div class="ac-icon">⚡</div>
+                            <h4>Rapid Development</h4>
+                            <p>Agile delivery with quality-first mindset</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Impact Section -->
-    <section class="section impact" id="impact">
+    <!-- Services Section -->
+    <section class="section services" id="services">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">THE RESULTS</span>
-                <h2>Unlocking Exponential Productivity</h2>
-                <p class="section-desc">Early deployments of the Enterprise Brain point to a step change in how fast — and how reliably — operational work gets done.</p>
+                <span class="section-tag">OUR SERVICES</span>
+                <h2>Comprehensive IT Solutions<br><span class="gradient-text">For Modern Enterprises</span></h2>
+                <p class="section-desc">We deliver end-to-end technology services — from strategy to deployment — tailored to accelerate your digital transformation journey.</p>
             </div>
-            <div class="impact-grid">
-                <div class="impact-card">
-                    <div class="impact-number">70%</div>
-                    <div class="impact-label">TIME REDUCTION</div>
-                    <p>In current operational processes and manual documentation tasks.</p>
+            <div class="services-grid">
+                <div class="service-card" data-service="cloud">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                    </div>
+                    <h3>Cloud Computing</h3>
+                    <p>End-to-end cloud solutions including migration, architecture, DevOps, and managed services across AWS, Azure, and GCP.</p>
+                    <ul class="service-features">
+                        <li>Cloud Migration & Modernization</li>
+                        <li>Infrastructure as Code</li>
+                        <li>CI/CD Pipeline Setup</li>
+                        <li>Cost Optimization</li>
+                    </ul>
                 </div>
-                <div class="impact-card">
-                    <div class="impact-number">3X</div>
-                    <div class="impact-label">PRODUCTIVITY GAIN</div>
-                    <p>Enabling teams to focus on strategic, high-value innovation.</p>
+                <div class="service-card" data-service="web">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Scalable, high-performance web applications built with modern frameworks and best-in-class architecture patterns.</p>
+                    <ul class="service-features">
+                        <li>Full-Stack Applications</li>
+                        <li>Progressive Web Apps</li>
+                        <li>E-Commerce Platforms</li>
+                        <li>API Development</li>
+                    </ul>
                 </div>
-                <div class="impact-card">
-                    <div class="impact-number">100%</div>
-                    <div class="impact-label">AUDIT ACCURACY</div>
-                    <p>Automated contradiction detection with exact source traceability.</p>
+                <div class="service-card" data-service="mobile">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Mobile Development</h3>
+                    <p>Native and cross-platform mobile applications that deliver exceptional user experiences on iOS and Android.</p>
+                    <ul class="service-features">
+                        <li>iOS & Android Native</li>
+                        <li>React Native & Flutter</li>
+                        <li>App Store Optimization</li>
+                        <li>Mobile Backend Services</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="ai">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a4 4 0 0 1 4 4c0 1.1-.6 2-1 2.6V10a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V8.6C8.6 8 8 7.1 8 6a4 4 0 0 1 4-4z"/><path d="M12 12v4"/><path d="M8 22h8"/><path d="M10 22v-4h4v4"/></svg>
+                    </div>
+                    <h3>AI & ML Solutions</h3>
+                    <p>Custom artificial intelligence and machine learning solutions that transform data into actionable intelligence.</p>
+                    <ul class="service-features">
+                        <li>Natural Language Processing</li>
+                        <li>Computer Vision</li>
+                        <li>Predictive Analytics</li>
+                        <li>LLM Integration</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="uiux">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Human-centered design that creates intuitive, engaging digital experiences driving higher user satisfaction and retention.</p>
+                    <ul class="service-features">
+                        <li>User Research & Testing</li>
+                        <li>Interface Design</li>
+                        <li>Design Systems</li>
+                        <li>Prototyping</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="iot">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.12 5.12a8 8 0 0 1 13.76 0"/><path d="M3.05 3.05a12 12 0 0 1 17.9 0"/><path d="M7.17 7.17a4 4 0 0 1 9.66 0"/><circle cx="12" cy="12" r="1"/><path d="M12 13v4"/><rect x="9" y="17" width="6" height="4" rx="1"/></svg>
+                    </div>
+                    <h3>Internet of Things</h3>
+                    <p>Connected device ecosystems with real-time monitoring, edge computing, and intelligent automation capabilities.</p>
+                    <ul class="service-features">
+                        <li>IoT Architecture Design</li>
+                        <li>Edge Computing</li>
+                        <li>Real-time Dashboards</li>
+                        <li>Device Management</li>
+                    </ul>
                 </div>
             </div>
-            <div class="impact-summary">
-                <div class="impact-summary-item">
-                    <span class="dot"></span>
-                    <span>One corpus, every format</span>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OUR PROCESS</span>
+                <h2>How We <span class="gradient-text">Deliver Excellence</span></h2>
+                <p class="section-desc">A proven methodology that ensures every project is delivered with precision, transparency, and measurable impact.</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h4>Discovery & Strategy</h4>
+                        <p>We deep-dive into your business goals, challenges, and technical landscape to craft a tailored digital strategy.</p>
+                    </div>
                 </div>
-                <div class="impact-summary-item">
-                    <span class="dot"></span>
-                    <span>Agents that act, not just answer</span>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h4>Architecture & Design</h4>
+                        <p>Our architects design scalable solutions while UX teams create intuitive interfaces that users love.</p>
+                    </div>
                 </div>
-                <div class="impact-summary-item">
-                    <span class="dot"></span>
-                    <span>Traceable, auditable output</span>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h4>Agile Development</h4>
+                        <p>Iterative sprints with continuous integration ensure rapid, high-quality delivery with full transparency.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h4>Deploy & Scale</h4>
+                        <p>Automated deployment pipelines and monitoring ensure smooth launches and effortless scaling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enterprise Brain Section -->
+    <section class="section enterprise-brain" id="enterprise-brain">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FLAGSHIP PRODUCT</span>
+                <h2>The <span class="gradient-text">Enterprise Brain</span></h2>
+                <p class="section-desc">Our flagship AI platform — orchestrating intelligent agents and LLMs to redefine productivity and automate the future of work for every industry.</p>
+            </div>
+            <div class="brain-showcase">
+                <div class="brain-visual">
+                    <div class="brain-orbit">
+                        <div class="orbit-ring ring-1"></div>
+                        <div class="orbit-ring ring-2"></div>
+                        <div class="orbit-ring ring-3"></div>
+                        <div class="brain-core">
+                            <span class="brain-core-text">ENTERPRISE<br>BRAIN</span>
+                        </div>
+                        <div class="orbit-node node-1"><span>R</span></div>
+                        <div class="orbit-node node-2"><span>S</span></div>
+                        <div class="orbit-node node-3"><span>V</span></div>
+                        <div class="orbit-node node-4"><span>T</span></div>
+                        <div class="orbit-node node-5"><span>D</span></div>
+                        <div class="orbit-node node-6"><span>H</span></div>
+                    </div>
+                </div>
+                <div class="brain-features">
+                    <div class="brain-feature">
+                        <div class="bf-icon">🔍</div>
+                        <div class="bf-content">
+                            <h4>Intelligent Search</h4>
+                            <p>Deep search across your entire document corpus with exact citations linked to source pages.</p>
+                        </div>
+                    </div>
+                    <div class="brain-feature">
+                        <div class="bf-icon">🤖</div>
+                        <div class="bf-content">
+                            <h4>Agentic Orchestration</h4>
+                            <p>Specialized AI agents plan, retrieve, validate, and act across systems — coordinated end to end.</p>
+                        </div>
+                    </div>
+                    <div class="brain-feature">
+                        <div class="bf-icon">📂</div>
+                        <div class="bf-content">
+                            <h4>Universal File Support</h4>
+                            <p>All file types ingested, indexed, and made searchable — regardless of format or language.</p>
+                        </div>
+                    </div>
+                    <div class="brain-feature">
+                        <div class="bf-icon">🌐</div>
+                        <div class="bf-content">
+                            <h4>Multilingual Transcription</h4>
+                            <p>Transcription across all file types with multilingual coverage feeding unified, searchable output.</p>
+                        </div>
+                    </div>
+                    <div class="brain-feature">
+                        <div class="bf-icon">✅</div>
+                        <div class="bf-content">
+                            <h4>Contradiction Detection</h4>
+                            <p>Automated detection of conflicting information with full traceability and audit trails.</p>
+                        </div>
+                    </div>
+                    <div class="brain-feature">
+                        <div class="bf-icon">⚡</div>
+                        <div class="bf-content">
+                            <h4>Real-time Observations</h4>
+                            <p>Analyses uploaded files instantly, extracts key observations, and presents structured insights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="brain-impact">
+                <div class="brain-stat">
+                    <div class="brain-stat-number">70%</div>
+                    <div class="brain-stat-label">Time Reduction</div>
+                    <p>In operational processes</p>
+                </div>
+                <div class="brain-stat">
+                    <div class="brain-stat-number">3X</div>
+                    <div class="brain-stat-label">Productivity Gain</div>
+                    <p>For knowledge teams</p>
+                </div>
+                <div class="brain-stat">
+                    <div class="brain-stat-number">100%</div>
+                    <div class="brain-stat-label">Audit Accuracy</div>
+                    <p>With source traceability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="section technologies" id="technologies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">TECH STACK</span>
+                <h2>Technologies We <span class="gradient-text">Master</span></h2>
+                <p class="section-desc">We leverage the most advanced and reliable technologies to build solutions that scale.</p>
+            </div>
+            <div class="tech-categories">
+                <div class="tech-category">
+                    <h4>Frontend</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Backend</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Go</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">.NET</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Cloud & DevOps</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Azure</span>
+                        <span class="tech-tag">GCP</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Kubernetes</span>
+                        <span class="tech-tag">Terraform</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>AI & Data</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Mobile</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Swift</span>
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Firebase</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Industries Section -->
-    <section class="section industries">
+    <section class="section industries" id="industries">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">INDUSTRIES WE SERVE</span>
-                <h2>Enterprise Brain for All Industry</h2>
+                <h2>Solutions for <span class="gradient-text">Every Industry</span></h2>
+                <p class="section-desc">Our expertise spans across diverse sectors, delivering tailored solutions that address industry-specific challenges.</p>
             </div>
             <div class="industries-grid">
-                <div class="industry-item">
-                    <span class="industry-icon">🏗️</span>
-                    <span>Engineering & Construction</span>
+                <div class="industry-card">
+                    <div class="industry-icon">🏥</div>
+                    <h4>Healthcare</h4>
+                    <p>Digital health platforms, telemedicine, and AI diagnostics</p>
                 </div>
-                <div class="industry-item">
-                    <span class="industry-icon">🏥</span>
-                    <span>Healthcare</span>
+                <div class="industry-card">
+                    <div class="industry-icon">💰</div>
+                    <h4>Finance & Banking</h4>
+                    <p>Fintech solutions, payment systems, and risk analytics</p>
                 </div>
-                <div class="industry-item">
-                    <span class="industry-icon">💰</span>
-                    <span>Finance</span>
+                <div class="industry-card">
+                    <div class="industry-icon">🏗️</div>
+                    <h4>Engineering & Construction</h4>
+                    <p>Project management, BIM integration, and document AI</p>
                 </div>
-                <div class="industry-item">
-                    <span class="industry-icon">⚖️</span>
-                    <span>Legal & Compliance</span>
+                <div class="industry-card">
+                    <div class="industry-icon">🏭</div>
+                    <h4>Manufacturing</h4>
+                    <p>IoT automation, predictive maintenance, and supply chain</p>
                 </div>
-                <div class="industry-item">
-                    <span class="industry-icon">🏭</span>
-                    <span>Manufacturing</span>
+                <div class="industry-card">
+                    <div class="industry-icon">🛒</div>
+                    <h4>E-Commerce & Retail</h4>
+                    <p>Marketplace platforms, inventory, and customer analytics</p>
                 </div>
-                <div class="industry-item">
-                    <span class="industry-icon">🚀</span>
-                    <span>Technology</span>
+                <div class="industry-card">
+                    <div class="industry-icon">📚</div>
+                    <h4>Education</h4>
+                    <p>EdTech platforms, LMS solutions, and adaptive learning</p>
                 </div>
+                <div class="industry-card">
+                    <div class="industry-icon">⚖️</div>
+                    <h4>Legal & Compliance</h4>
+                    <p>Document analysis, contract AI, and regulatory tech</p>
+                </div>
+                <div class="industry-card">
+                    <div class="industry-icon">🚀</div>
+                    <h4>Startups & SaaS</h4>
+                    <p>MVP development, scaling architecture, and growth tech</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss how Radiant AI Techserve can accelerate your digital journey with intelligent technology solutions.</p>
+                <a href="#contact" class="btn btn-primary btn-large">
+                    <span>Start a Conversation</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
             </div>
         </div>
     </section>
@@ -283,47 +512,83 @@
     <section class="section contact" id="contact">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">GET STARTED</span>
-                <h2>Let's Build Your Enterprise Brain</h2>
-                <p class="section-desc">Reach out to explore how agentic AI orchestration can unify your organisation's knowledge and automate its workflows.</p>
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2>Let's Build <span class="gradient-text">Together</span></h2>
+                <p class="section-desc">Have a project in mind? Reach out to explore how we can help you achieve your technology goals.</p>
             </div>
             <div class="contact-grid">
                 <div class="contact-info">
                     <div class="contact-card">
-                        <div class="contact-icon">📧</div>
+                        <div class="contact-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
                         <div>
                             <span class="contact-label">EMAIL</span>
-                            <a href="mailto:info@radiantai.com">info@radiantai.com</a>
+                            <a href="mailto:info@radiantai.in">info@radiantai.in</a>
                         </div>
                     </div>
                     <div class="contact-card">
-                        <div class="contact-icon">🌐</div>
+                        <div class="contact-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
                         <div>
                             <span class="contact-label">WEBSITE</span>
                             <a href="https://www.radiantai.in" target="_blank" rel="noopener">www.radiantai.in</a>
                         </div>
                     </div>
-
+                    <div class="contact-card">
+                        <div class="contact-icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">LOCATION</span>
+                            <p>Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-company-info">
+                        <h4>Radiant AI Techserve Private Limited</h4>
+                        <p>Empowering businesses through intelligent technology solutions. From cloud infrastructure to AI-driven enterprise platforms — we're your trusted technology partner.</p>
+                    </div>
                 </div>
                 <div class="contact-form-wrapper">
                     <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Work Email</label>
+                                <input type="email" id="email" name="email" required placeholder="you@company.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" placeholder="Your company name">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Interested In</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="cloud">Cloud Computing</option>
+                                    <option value="web">Web Development</option>
+                                    <option value="mobile">Mobile Development</option>
+                                    <option value="ai">AI & ML Solutions</option>
+                                    <option value="uiux">UI/UX Design</option>
+                                    <option value="iot">Internet of Things</option>
+                                    <option value="enterprise-brain">Enterprise Brain</option>
+                                </select>
+                            </div>
                         </div>
                         <div class="form-group">
-                            <label for="email">Work Email</label>
-                            <input type="email" id="email" name="email" required placeholder="you@company.com">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project requirements..."></textarea>
                         </div>
-                        <div class="form-group">
-                            <label for="company">Company</label>
-                            <input type="text" id="company" name="company" placeholder="Your company name">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">How can we help?</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your use case..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
                     </form>
                 </div>
             </div>
@@ -332,20 +597,47 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <img src="assets/logo.png" alt="RadiantAI" class="footer-logo">
-                <p>Enterprise Brain for All Industry</p>
-            </div>
-            <div class="footer-links">
-                <a href="#about">About</a>
-                <a href="#capabilities">Capabilities</a>
-                <a href="#orchestration">Orchestration</a>
-                <a href="#impact">Impact</a>
-                <a href="#contact">Contact</a>
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo-wrapper">
+                        <img src="assets/logo.jpg" alt="Radiant AI Techserve" class="footer-logo">
+                        <div class="footer-logo-text">
+                            <span class="logo-name">Radiant<span class="highlight">AI</span></span>
+                            <span class="logo-tagline">Techserve</span>
+                        </div>
+                    </div>
+                    <p>Empowering enterprises with AI-driven technology solutions. Building the future of intelligent business.</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#about">About Us</a>
+                        <a href="#services">Services</a>
+                        <a href="#industries">Industries</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="#services">Cloud Computing</a>
+                        <a href="#services">Web Development</a>
+                        <a href="#services">Mobile Development</a>
+                        <a href="#services">AI & ML Solutions</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Products</h4>
+                        <a href="#enterprise-brain">Enterprise Brain</a>
+                        <a href="#enterprise-brain">Agentic AI</a>
+                        <a href="#technologies">Technologies</a>
+                    </div>
+                </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 RadiantAI Private Limited. All rights reserved.</p>
+                <p>&copy; 2025 Radiant AI Techserve Private Limited. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
             </div>
         </div>
     </footer>
