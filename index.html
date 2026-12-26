@@ -3,14 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radiant AI Techserve — AI-Powered IT Solutions & Enterprise Brain</title>
-    <meta name="description" content="Radiant AI Techserve Private Limited delivers cutting-edge IT services including Cloud Computing, Web & Mobile Development, AI/ML Solutions, and our flagship Enterprise Brain platform.">
+    <title>Radiant AI Techserve — B2B AI Solutions, Custom Software & IT Consulting</title>
+    <meta name="description" content="Radiant AI Techserve builds, deploys and maintains AI-powered applications, machine learning models, LLMOps, cloud infrastructure and DevOps for domestic and international enterprises. Custom software, enterprise integration, automation and IT consulting.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
     <!-- Preloader -->
     <div class="preloader" id="preloader">
         <div class="preloader-inner">
@@ -33,8 +35,10 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#enterprise-brain">Enterprise Brain</a></li>
-                <li><a href="#technologies">Technologies</a></li>
+                <li><a href="#video">Demo Video</a></li>
+                <li><a href="#technologies">Tech Stack</a></li>
                 <li><a href="#industries">Industries</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#contact" class="btn btn-nav">Get in Touch</a></li>
             </ul>
             <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
@@ -47,6 +51,7 @@
 
     <!-- Hero Section -->
     <section class="hero">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
         <div class="hero-particles" id="heroParticles"></div>
         <div class="hero-gradient-orbs">
             <div class="orb orb-1"></div>
@@ -56,17 +61,18 @@
         <div class="container hero-content">
             <div class="hero-badge">
                 <span class="badge-dot"></span>
-                AI-Powered IT Solutions • Enterprise Intelligence
+                B2B AI Solutions • Custom Software • IT Consulting
             </div>
             <h1>
-                <span class="hero-line">Transforming Business</span>
-                <span class="hero-line">with <span class="gradient-text">Intelligent</span></span>
-                <span class="hero-line">Technology</span>
+                <span class="hero-line">AI Solutions That</span>
+                <span class="hero-line">Power <span class="gradient-text">Enterprise</span></span>
+                <span class="hero-line">Growth</span>
             </h1>
-            <p class="hero-subtitle">From cloud infrastructure to AI-driven enterprise solutions — we architect, build, and scale technology that empowers your business to lead in the digital era.</p>
+            <div class="hero-typed"><span class="typed-prefix">We build</span> <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span></div>
+            <p class="hero-subtitle">We design, develop, deploy and maintain AI-powered applications, machine learning models, cloud infrastructure and LLMOps pipelines for businesses in India and around the world.</p>
             <div class="hero-cta">
                 <a href="#services" class="btn btn-primary">
-                    <span>Explore Our Services</span>
+                    <span>Explore AI Services</span>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
                 <a href="#enterprise-brain" class="btn btn-glass">
@@ -74,7 +80,12 @@
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
                 </a>
             </div>
-
+            <div class="hero-stats">
+                <div class="hero-stat"><span class="stat-number" data-target="12">0</span><span class="stat-suffix">+</span><span class="stat-label">AI &amp; IT Service Lines</span></div>
+                <div class="hero-stat"><span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span><span class="stat-label">Industries Served</span></div>
+                <div class="hero-stat"><span class="stat-number" data-target="4">0</span><span class="stat-label">Stage Delivery Lifecycle</span></div>
+                <div class="hero-stat"><span class="stat-number" data-target="3">0</span><span class="stat-label">Major Cloud Platforms</span></div>
+            </div>
         </div>
         <div class="hero-scroll-indicator">
             <div class="mouse">
@@ -84,42 +95,50 @@
         </div>
     </section>
 
+    <!-- Tech Marquee -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+            <span>OpenAI</span><span>Amazon Bedrock</span><span>Claude</span><span>Llama</span><span>LangChain</span><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span><span>Kubernetes</span><span>Docker</span><span>Terraform</span><span>AWS</span><span>Azure</span><span>GCP</span><span>FastAPI</span><span>React</span>
+            <span>OpenAI</span><span>Amazon Bedrock</span><span>Claude</span><span>Llama</span><span>LangChain</span><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span><span>Kubernetes</span><span>Docker</span><span>Terraform</span><span>AWS</span><span>Azure</span><span>GCP</span><span>FastAPI</span><span>React</span>
+        </div>
+    </div>
+
     <!-- About Section -->
     <section class="section about" id="about">
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">WHO WE ARE</span>
-                <h2>Driving Innovation Through<br><span class="gradient-text">AI & Technology</span></h2>
+                <h2>Your B2B Partner for<br><span class="gradient-text">AI & Enterprise Technology</span></h2>
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <p class="about-lead"><strong>Radiant AI Techserve Private Limited</strong> is a next-generation technology company that combines artificial intelligence with full-stack IT services to deliver transformative digital solutions.</p>
-                    <p>We bring together domain experts, AI researchers, and seasoned engineers to help enterprises modernize their infrastructure, build intelligent applications, and unlock the power of their data. From startups to large enterprises, we partner with organizations across industries to turn complex challenges into elegant, scalable solutions.</p>
-                    <p>Our flagship product — the <strong>Enterprise Brain</strong> — represents the pinnacle of our AI expertise, orchestrating intelligent agents across your entire organization's knowledge base.</p>
+                    <p class="about-lead"><strong>Radiant AI Techserve Private Limited</strong> operates in the Information Technology and Artificial Intelligence sector, delivering B2B AI solutions, custom software development and IT consulting to domestic and international clients.</p>
+                    <p>We take AI from idea to production. Our teams design, develop, deploy and maintain AI-powered applications, machine learning models, cloud infrastructure, DevOps and LLMOps, then integrate them with the enterprise software you already run.</p>
+                    <p>Our flagship product, the <strong>Enterprise Brain</strong>, shows what we build: agentic AI that searches, validates and acts across an organization's knowledge. Every engagement is backed by automation and ongoing technical support after go-live.</p>
                     <div class="about-highlights">
                         <div class="highlight-item">
                             <div class="highlight-icon">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                             </div>
-                            <span>Industry-proven methodologies</span>
+                            <span>AI-first engineering, from model to production</span>
                         </div>
                         <div class="highlight-item">
                             <div class="highlight-icon">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                             </div>
-                            <span>End-to-end digital transformation</span>
+                            <span>Design, develop, deploy and maintain</span>
                         </div>
                         <div class="highlight-item">
                             <div class="highlight-icon">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                             </div>
-                            <span>AI-first approach to problem solving</span>
+                            <span>Serving domestic and international clients</span>
                         </div>
                         <div class="highlight-item">
                             <div class="highlight-icon">
                                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                             </div>
-                            <span>Dedicated support & maintenance</span>
+                            <span>Ongoing technical support and maintenance</span>
                         </div>
                     </div>
                 </div>
@@ -128,17 +147,17 @@
                         <div class="about-card ac-1">
                             <div class="ac-icon">🧠</div>
                             <h4>AI & Machine Learning</h4>
-                            <p>Custom AI solutions powered by cutting-edge research</p>
+                            <p>Production-grade models and AI-powered applications built around your data</p>
                         </div>
                         <div class="about-card ac-2">
                             <div class="ac-icon">☁️</div>
-                            <h4>Cloud Architecture</h4>
-                            <p>Scalable, secure cloud infrastructure design</p>
+                            <h4>Cloud, DevOps & LLMOps</h4>
+                            <p>Secure infrastructure and pipelines to deploy and run AI at scale</p>
                         </div>
                         <div class="about-card ac-3">
                             <div class="ac-icon">⚡</div>
-                            <h4>Rapid Development</h4>
-                            <p>Agile delivery with quality-first mindset</p>
+                            <h4>Integration & Automation</h4>
+                            <p>AI connected to your enterprise software and workflows</p>
                         </div>
                     </div>
                 </div>
@@ -151,92 +170,176 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">OUR SERVICES</span>
-                <h2>Comprehensive IT Solutions<br><span class="gradient-text">For Modern Enterprises</span></h2>
-                <p class="section-desc">We deliver end-to-end technology services — from strategy to deployment — tailored to accelerate your digital transformation journey.</p>
+                <h2>AI, Software & Cloud<br><span class="gradient-text">Built for Enterprises</span></h2>
+                <p class="section-desc">From AI applications and ML models to cloud, DevOps, LLMOps and long-term support, we cover the full lifecycle of enterprise AI.</p>
             </div>
             <div class="services-grid">
+                <div class="service-card" data-service="ai-apps">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                    </div>
+                    <h3>AI-Powered Applications</h3>
+                    <p>Intelligent applications that embed AI into customer-facing and internal workflows, built and deployed end to end.</p>
+                    <ul class="service-features">
+                        <li>Copilots & AI Assistants</li>
+                        <li>RAG & Knowledge Search</li>
+                        <li>Document Intelligence</li>
+                        <li>Agentic AI Workflows</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="ml">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+                    </div>
+                    <h3>Machine Learning Models</h3>
+                    <p>Custom models trained on your data, validated for accuracy and delivered ready for production.</p>
+                    <ul class="service-features">
+                        <li>Predictive Analytics</li>
+                        <li>NLP & Computer Vision</li>
+                        <li>Model Training & Tuning</li>
+                        <li>Fine-tuning Foundation Models</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="llmops">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a9 9 0 1 1-3-6.7"/><polyline points="21 3 21 9 15 9"/></svg>
+                    </div>
+                    <h3>LLMOps & MLOps</h3>
+                    <p>Operate language models reliably in production with versioning, evaluation and monitoring.</p>
+                    <ul class="service-features">
+                        <li>Prompt & Model Versioning</li>
+                        <li>Evaluation & Guardrails</li>
+                        <li>Observability & Cost Control</li>
+                        <li>Model Serving & Scaling</li>
+                    </ul>
+                </div>
                 <div class="service-card" data-service="cloud">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
                         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
                     </div>
-                    <h3>Cloud Computing</h3>
-                    <p>End-to-end cloud solutions including migration, architecture, DevOps, and managed services across AWS, Azure, and GCP.</p>
+                    <h3>Cloud Infrastructure</h3>
+                    <p>Secure, scalable cloud foundations for AI and enterprise workloads across AWS, Azure and GCP.</p>
                     <ul class="service-features">
-                        <li>Cloud Migration & Modernization</li>
+                        <li>Cloud Architecture & Migration</li>
                         <li>Infrastructure as Code</li>
-                        <li>CI/CD Pipeline Setup</li>
-                        <li>Cost Optimization</li>
+                        <li>GPU & AI Workload Setup</li>
+                        <li>Security & Cost Optimization</li>
                     </ul>
                 </div>
-                <div class="service-card" data-service="web">
+                <div class="service-card" data-service="devops">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3>DevOps & Automation</h3>
+                    <p>CI/CD, containers and automation that ship software faster and keep it stable.</p>
+                    <ul class="service-features">
+                        <li>CI/CD Pipelines</li>
+                        <li>Docker & Kubernetes</li>
+                        <li>Monitoring & Reliability</li>
+                        <li>Process Automation</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="integration">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                    </div>
+                    <h3>Enterprise Software Integration</h3>
+                    <p>Connect AI and new applications to ERP, CRM, data platforms and legacy systems without disruption.</p>
+                    <ul class="service-features">
+                        <li>API & Middleware Development</li>
+                        <li>ERP / CRM Integration</li>
+                        <li>Data Pipelines</li>
+                        <li>Legacy Modernization</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="custom">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
                         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
                     </div>
-                    <h3>Web Development</h3>
-                    <p>Scalable, high-performance web applications built with modern frameworks and best-in-class architecture patterns.</p>
+                    <h3>Custom Software Development</h3>
+                    <p>Web, mobile and backend products engineered around your business requirements.</p>
                     <ul class="service-features">
-                        <li>Full-Stack Applications</li>
-                        <li>Progressive Web Apps</li>
-                        <li>E-Commerce Platforms</li>
-                        <li>API Development</li>
+                        <li>Full-Stack Web Applications</li>
+                        <li>Mobile Apps</li>
+                        <li>APIs & Microservices</li>
+                        <li>SaaS Platforms</li>
                     </ul>
                 </div>
-                <div class="service-card" data-service="mobile">
+                <div class="service-card" data-service="consulting">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
                     </div>
-                    <h3>Mobile Development</h3>
-                    <p>Native and cross-platform mobile applications that deliver exceptional user experiences on iOS and Android.</p>
+                    <h3>IT & AI Consulting</h3>
+                    <p>Clear strategy, architecture reviews and roadmaps to adopt AI where it pays off.</p>
                     <ul class="service-features">
-                        <li>iOS & Android Native</li>
-                        <li>React Native & Flutter</li>
-                        <li>App Store Optimization</li>
-                        <li>Mobile Backend Services</li>
+                        <li>AI Readiness Assessment</li>
+                        <li>Solution Architecture</li>
+                        <li>Technology Roadmaps</li>
+                        <li>Vendor & Tool Selection</li>
                     </ul>
                 </div>
-                <div class="service-card" data-service="ai">
+                <div class="service-card" data-service="support">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a4 4 0 0 1 4 4c0 1.1-.6 2-1 2.6V10a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V8.6C8.6 8 8 7.1 8 6a4 4 0 0 1 4-4z"/><path d="M12 12v4"/><path d="M8 22h8"/><path d="M10 22v-4h4v4"/></svg>
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
                     </div>
-                    <h3>AI & ML Solutions</h3>
-                    <p>Custom artificial intelligence and machine learning solutions that transform data into actionable intelligence.</p>
+                    <h3>Technical Support & Maintenance</h3>
+                    <p>Ongoing support that keeps your systems, models and pipelines healthy after launch.</p>
                     <ul class="service-features">
-                        <li>Natural Language Processing</li>
-                        <li>Computer Vision</li>
-                        <li>Predictive Analytics</li>
-                        <li>LLM Integration</li>
+                        <li>Monitoring & Incident Response</li>
+                        <li>Model Retraining & Updates</li>
+                        <li>Upgrades & Patching</li>
+                        <li>SLA-based Support</li>
                     </ul>
                 </div>
-                <div class="service-card" data-service="uiux">
+                <div class="service-card" data-service="voice">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
                     </div>
-                    <h3>UI/UX Design</h3>
-                    <p>Human-centered design that creates intuitive, engaging digital experiences driving higher user satisfaction and retention.</p>
+                    <h3>Voice & Conversational AI</h3>
+                    <p>Chat and voice agents that understand natural language, answer in real time and take action in your systems.</p>
                     <ul class="service-features">
-                        <li>User Research & Testing</li>
-                        <li>Interface Design</li>
-                        <li>Design Systems</li>
-                        <li>Prototyping</li>
+                        <li>Customer Support Agents</li>
+                        <li>Multilingual Voice Bots</li>
+                        <li>Call & Meeting Transcription</li>
+                        <li>Human Handoff & Analytics</li>
                     </ul>
                 </div>
-                <div class="service-card" data-service="iot">
+                <div class="service-card" data-service="data">
                     <div class="service-card-glow"></div>
                     <div class="service-icon-wrapper">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5.12 5.12a8 8 0 0 1 13.76 0"/><path d="M3.05 3.05a12 12 0 0 1 17.9 0"/><path d="M7.17 7.17a4 4 0 0 1 9.66 0"/><circle cx="12" cy="12" r="1"/><path d="M12 13v4"/><rect x="9" y="17" width="6" height="4" rx="1"/></svg>
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
                     </div>
-                    <h3>Internet of Things</h3>
-                    <p>Connected device ecosystems with real-time monitoring, edge computing, and intelligent automation capabilities.</p>
+                    <h3>Data Engineering & Analytics</h3>
+                    <p>Reliable data foundations and dashboards that feed your models and your decisions.</p>
                     <ul class="service-features">
-                        <li>IoT Architecture Design</li>
-                        <li>Edge Computing</li>
-                        <li>Real-time Dashboards</li>
-                        <li>Device Management</li>
+                        <li>Data Pipelines & Lakes</li>
+                        <li>ETL / ELT Automation</li>
+                        <li>BI Dashboards</li>
+                        <li>Feature Stores</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-service="governance">
+                    <div class="service-card-glow"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    </div>
+                    <h3>AI Security & Governance</h3>
+                    <p>Responsible AI practices that protect data and keep outputs auditable and compliant.</p>
+                    <ul class="service-features">
+                        <li>Access Control & Data Privacy</li>
+                        <li>Guardrails & Red-Teaming</li>
+                        <li>Audit Trails</li>
+                        <li>Compliance Readiness</li>
                     </ul>
                 </div>
             </div>
@@ -249,35 +352,35 @@
             <div class="section-header">
                 <span class="section-tag">OUR PROCESS</span>
                 <h2>How We <span class="gradient-text">Deliver Excellence</span></h2>
-                <p class="section-desc">A proven methodology that ensures every project is delivered with precision, transparency, and measurable impact.</p>
+                <p class="section-desc">A clear lifecycle that takes AI from first conversation to maintained production system.</p>
             </div>
             <div class="process-timeline">
                 <div class="process-step">
                     <div class="step-number">01</div>
                     <div class="step-content">
-                        <h4>Discovery & Strategy</h4>
-                        <p>We deep-dive into your business goals, challenges, and technical landscape to craft a tailored digital strategy.</p>
+                        <h4>Discover & Consult</h4>
+                        <p>We study your goals, data and systems, then define use cases and a roadmap with measurable outcomes.</p>
                     </div>
                 </div>
                 <div class="process-step">
                     <div class="step-number">02</div>
                     <div class="step-content">
-                        <h4>Architecture & Design</h4>
-                        <p>Our architects design scalable solutions while UX teams create intuitive interfaces that users love.</p>
+                        <h4>Design & Architect</h4>
+                        <p>We design the AI, data and cloud architecture, with security and integration planned from day one.</p>
                     </div>
                 </div>
                 <div class="process-step">
                     <div class="step-number">03</div>
                     <div class="step-content">
-                        <h4>Agile Development</h4>
-                        <p>Iterative sprints with continuous integration ensure rapid, high-quality delivery with full transparency.</p>
+                        <h4>Develop & Validate</h4>
+                        <p>Iterative sprints build and evaluate applications and models, with regular demos and testing.</p>
                     </div>
                 </div>
                 <div class="process-step">
                     <div class="step-number">04</div>
                     <div class="step-content">
-                        <h4>Deploy & Scale</h4>
-                        <p>Automated deployment pipelines and monitoring ensure smooth launches and effortless scaling.</p>
+                        <h4>Deploy & Support</h4>
+                        <p>DevOps and LLMOps pipelines ship to production, and we maintain, monitor and improve after launch.</p>
                     </div>
                 </div>
             </div>
@@ -380,29 +483,40 @@
             <div class="section-header">
                 <span class="section-tag">TECH STACK</span>
                 <h2>Technologies We <span class="gradient-text">Master</span></h2>
-                <p class="section-desc">We leverage the most advanced and reliable technologies to build solutions that scale.</p>
+                <p class="section-desc">The frameworks, models and platforms we use to build and run AI systems.</p>
             </div>
             <div class="tech-categories">
                 <div class="tech-category">
-                    <h4>Frontend</h4>
+                    <h4>Generative AI & LLMs</h4>
                     <div class="tech-tags">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Next.js</span>
-                        <span class="tech-tag">Angular</span>
-                        <span class="tech-tag">Vue.js</span>
-                        <span class="tech-tag">TypeScript</span>
-                        <span class="tech-tag">Tailwind CSS</span>
+                        <span class="tech-tag">OpenAI</span>
+                        <span class="tech-tag">Amazon Bedrock</span>
+                        <span class="tech-tag">Anthropic Claude</span>
+                        <span class="tech-tag">Llama</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">LlamaIndex</span>
                     </div>
                 </div>
                 <div class="tech-category">
-                    <h4>Backend</h4>
+                    <h4>Machine Learning</h4>
                     <div class="tech-tags">
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Java</span>
-                        <span class="tech-tag">Go</span>
-                        <span class="tech-tag">FastAPI</span>
-                        <span class="tech-tag">.NET</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">scikit-learn</span>
+                        <span class="tech-tag">Hugging Face</span>
+                        <span class="tech-tag">XGBoost</span>
+                        <span class="tech-tag">OpenCV</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h4>Data & Vector Stores</h4>
+                    <div class="tech-tags">
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">pgvector</span>
+                        <span class="tech-tag">OpenSearch</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Redis</span>
+                        <span class="tech-tag">Apache Kafka</span>
                     </div>
                 </div>
                 <div class="tech-category">
@@ -414,27 +528,30 @@
                         <span class="tech-tag">Docker</span>
                         <span class="tech-tag">Kubernetes</span>
                         <span class="tech-tag">Terraform</span>
+                        <span class="tech-tag">GitHub Actions</span>
                     </div>
                 </div>
                 <div class="tech-category">
-                    <h4>AI & Data</h4>
+                    <h4>LLMOps & MLOps</h4>
                     <div class="tech-tags">
-                        <span class="tech-tag">PyTorch</span>
-                        <span class="tech-tag">TensorFlow</span>
-                        <span class="tech-tag">LangChain</span>
-                        <span class="tech-tag">OpenAI</span>
-                        <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">MLflow</span>
+                        <span class="tech-tag">LangSmith</span>
+                        <span class="tech-tag">Prometheus</span>
+                        <span class="tech-tag">Grafana</span>
+                        <span class="tech-tag">Airflow</span>
+                        <span class="tech-tag">Kubeflow</span>
                     </div>
                 </div>
                 <div class="tech-category">
-                    <h4>Mobile</h4>
+                    <h4>Application Stack</h4>
                     <div class="tech-tags">
-                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">TypeScript</span>
                         <span class="tech-tag">Flutter</span>
-                        <span class="tech-tag">Swift</span>
-                        <span class="tech-tag">Kotlin</span>
-                        <span class="tech-tag">Firebase</span>
                     </div>
                 </div>
             </div>
@@ -447,49 +564,188 @@
             <div class="section-header">
                 <span class="section-tag">INDUSTRIES WE SERVE</span>
                 <h2>Solutions for <span class="gradient-text">Every Industry</span></h2>
-                <p class="section-desc">Our expertise spans across diverse sectors, delivering tailored solutions that address industry-specific challenges.</p>
+                <p class="section-desc">We build AI and software for clients in India and abroad, tailored to the demands of each sector.</p>
             </div>
             <div class="industries-grid">
                 <div class="industry-card">
                     <div class="industry-icon">🏥</div>
                     <h4>Healthcare</h4>
-                    <p>Digital health platforms, telemedicine, and AI diagnostics</p>
+                    <p>Clinical document AI, diagnostics support and patient-facing assistants</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">💰</div>
                     <h4>Finance & Banking</h4>
-                    <p>Fintech solutions, payment systems, and risk analytics</p>
+                    <p>Risk analytics, fraud detection and compliance automation</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">🏗️</div>
                     <h4>Engineering & Construction</h4>
-                    <p>Project management, BIM integration, and document AI</p>
+                    <p>Document AI, knowledge search and project intelligence</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">🏭</div>
                     <h4>Manufacturing</h4>
-                    <p>IoT automation, predictive maintenance, and supply chain</p>
+                    <p>Predictive maintenance, quality vision and supply chain AI</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">🛒</div>
                     <h4>E-Commerce & Retail</h4>
-                    <p>Marketplace platforms, inventory, and customer analytics</p>
+                    <p>Recommendations, demand forecasting and support automation</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">📚</div>
                     <h4>Education</h4>
-                    <p>EdTech platforms, LMS solutions, and adaptive learning</p>
+                    <p>Adaptive learning, AI tutors and content automation</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">⚖️</div>
                     <h4>Legal & Compliance</h4>
-                    <p>Document analysis, contract AI, and regulatory tech</p>
+                    <p>Contract analysis, policy search and audit trails</p>
                 </div>
                 <div class="industry-card">
                     <div class="industry-icon">🚀</div>
                     <h4>Startups & SaaS</h4>
-                    <p>MVP development, scaling architecture, and growth tech</p>
+                    <p>AI features, MVPs and scalable cloud architecture</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Video Section -->
+    <section class="section video-section" id="video">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">PRODUCT DEMO</span>
+                <h2>Watch How We Turn Data Into <span class="gradient-text">Working AI</span></h2>
+                <p class="section-desc">A 40-second walkthrough of our approach: from scattered enterprise data to deployed, monitored and supported AI.</p>
+            </div>
+            <div class="video-player" id="videoPlayer">
+                <div class="vp-stage" id="vpStage">
+                    <video class="vp-real" id="vpReal" controls preload="metadata" playsinline hidden></video>
+
+                    <div class="vp-scene" data-scene="0">
+                        <div class="vp-files">
+                            <span style="--x:12%;--y:22%;--d:0s">📄 Contracts.pdf</span>
+                            <span style="--x:62%;--y:14%;--d:.4s">🗄️ ERP Database</span>
+                            <span style="--x:30%;--y:62%;--d:.8s">✉️ Emails</span>
+                            <span style="--x:68%;--y:58%;--d:1.2s">📊 Reports.xlsx</span>
+                            <span style="--x:8%;--y:44%;--d:1.6s">🎙️ Call Recordings</span>
+                            <span style="--x:46%;--y:36%;--d:2s">📁 Wikis &amp; Docs</span>
+                        </div>
+                        <div class="vp-text"><small>01 · THE PROBLEM</small><h3>Your knowledge is scattered<br>across tools and teams</h3></div>
+                    </div>
+
+                    <div class="vp-scene" data-scene="1">
+                        <div class="vp-ingest">
+                            <div class="vp-src"><i>📄</i><i>🗄️</i><i>✉️</i><i>📊</i></div>
+                            <div class="vp-arrow"><b></b><b></b><b></b></div>
+                            <div class="vp-core"><span>AI</span><em></em></div>
+                            <div class="vp-arrow"><b></b><b></b><b></b></div>
+                            <div class="vp-out"><u>Indexed</u><u>Searchable</u><u>Cited</u></div>
+                        </div>
+                        <div class="vp-text"><small>02 · INGEST</small><h3>We connect, ingest and<br>understand every format</h3></div>
+                    </div>
+
+                    <div class="vp-scene" data-scene="2">
+                        <div class="vp-agents">
+                            <div class="vp-agent" style="--i:0">🧭<span>Planner</span></div>
+                            <div class="vp-agent" style="--i:1">🔎<span>Retriever</span></div>
+                            <div class="vp-agent" style="--i:2">✅<span>Validator</span></div>
+                            <div class="vp-agent" style="--i:3">⚡<span>Actor</span></div>
+                        </div>
+                        <div class="vp-text"><small>03 · AGENTIC AI</small><h3>Agents plan, retrieve, validate<br>and act across your systems</h3></div>
+                    </div>
+
+                    <div class="vp-scene" data-scene="3">
+                        <div class="vp-pipeline">
+                            <div class="vp-step" style="--i:0">🧪<span>Build &amp; Evaluate</span></div>
+                            <div class="vp-step" style="--i:1">🐳<span>Containerize</span></div>
+                            <div class="vp-step" style="--i:2">☁️<span>Deploy to Cloud</span></div>
+                            <div class="vp-step" style="--i:3">📈<span>Monitor &amp; Improve</span></div>
+                        </div>
+                        <div class="vp-text"><small>04 · DEVOPS &amp; LLMOPS</small><h3>Shipped to production with<br>pipelines that keep it reliable</h3></div>
+                    </div>
+
+                    <div class="vp-scene" data-scene="4">
+                        <div class="vp-final">
+                            <div class="vp-logo">Radiant<span>AI</span></div>
+                            <div class="vp-chips"><u>AI Applications</u><u>ML Models</u><u>LLMOps</u><u>Cloud &amp; DevOps</u><u>Integration</u><u>Support</u></div>
+                        </div>
+                        <div class="vp-text"><small>05 · YOUR PARTNER</small><h3>Design. Build. Deploy. Maintain.</h3></div>
+                    </div>
+
+                    <button class="vp-big-play" id="vpBig" aria-label="Play demo video"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+                </div>
+                <div class="vp-controls">
+                    <button class="vp-btn" id="vpToggle" aria-label="Play or pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+                    <div class="vp-bar" id="vpBar"><div class="vp-fill" id="vpFill"></div></div>
+                    <span class="vp-time" id="vpTime">0:00 / 0:40</span>
+                </div>
+                <div class="vp-scenes" id="vpScenes">
+                    <button data-go="0">Problem</button><button data-go="1">Ingest</button><button data-go="2">Agents</button><button data-go="3">Deploy</button><button data-go="4">Partner</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Demo Section -->
+    <section class="section demo" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">SEE IT IN ACTION</span>
+                <h2>AI That <span class="gradient-text">Works Like Your Team</span></h2>
+                <p class="section-desc">A preview of the kind of AI assistants we build. Pick a use case to watch a sample conversation. These are illustrative examples, not live systems.</p>
+            </div>
+            <div class="demo-wrap">
+                <div class="demo-tabs" id="demoTabs">
+                    <button class="demo-tab active" data-demo="docs"><span>📄</span> Document Q&amp;A</button>
+                    <button class="demo-tab" data-demo="voice"><span>🎙️</span> Voice Support Agent</button>
+                    <button class="demo-tab" data-demo="ops"><span>⚙️</span> Ops Automation</button>
+                </div>
+                <div class="chat-window">
+                    <div class="chat-bar">
+                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                        <span class="chat-title" id="chatTitle">Enterprise Brain · Document Q&amp;A</span>
+                        <span class="chat-live"><i></i> Demo</span>
+                    </div>
+                    <div class="chat-body" id="chatBody"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Questions, <span class="gradient-text">Answered</span></h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>What does Radiant AI Techserve do?</summary>
+                    <p>We provide B2B AI solutions, custom software development and IT consulting. We design, develop, deploy and maintain AI-powered applications, machine learning models, cloud infrastructure, DevOps and LLMOps.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Do you work with international clients?</summary>
+                    <p>Yes. We serve both domestic and international clients and work with teams across time zones.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can you integrate AI with our existing software?</summary>
+                    <p>Yes. We build integrations with ERP, CRM, data platforms and legacy systems through APIs and middleware, so AI fits into the tools your teams already use.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What is LLMOps and why does it matter?</summary>
+                    <p>LLMOps covers deploying, evaluating, monitoring and updating large language model applications in production. It keeps answers accurate, costs controlled and behavior safe over time.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Do you support systems after launch?</summary>
+                    <p>Yes. We provide ongoing technical support and maintenance, including monitoring, model updates, patching and incident response.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How do we get started?</summary>
+                    <p>Use the contact form below. We will schedule a discovery call, review your goals and data, and propose a scoped plan.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -498,10 +754,10 @@
     <section class="section cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Transform Your Business?</h2>
-                <p>Let's discuss how Radiant AI Techserve can accelerate your digital journey with intelligent technology solutions.</p>
+                <h2>Ready to Put AI to Work in Your Business?</h2>
+                <p>Tell us the problem. We will propose the AI solution, the architecture and a path to production.</p>
                 <a href="#contact" class="btn btn-primary btn-large">
-                    <span>Start a Conversation</span>
+                    <span>Talk to an AI Expert</span>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </div>
@@ -514,7 +770,7 @@
             <div class="section-header">
                 <span class="section-tag">GET IN TOUCH</span>
                 <h2>Let's Build <span class="gradient-text">Together</span></h2>
-                <p class="section-desc">Have a project in mind? Reach out to explore how we can help you achieve your technology goals.</p>
+                <p class="section-desc">Planning an AI project, a cloud migration or a software build? Reach out and we will respond with next steps.</p>
             </div>
             <div class="contact-grid">
                 <div class="contact-info">
@@ -547,7 +803,7 @@
                     </div>
                     <div class="contact-company-info">
                         <h4>Radiant AI Techserve Private Limited</h4>
-                        <p>Empowering businesses through intelligent technology solutions. From cloud infrastructure to AI-driven enterprise platforms — we're your trusted technology partner.</p>
+                        <p>B2B AI solutions, custom software development and IT consulting for domestic and international clients, with ongoing technical support.</p>
                     </div>
                 </div>
                 <div class="contact-form-wrapper">
@@ -571,12 +827,18 @@
                                 <label for="service">Service Interested In</label>
                                 <select id="service" name="service">
                                     <option value="">Select a service</option>
-                                    <option value="cloud">Cloud Computing</option>
-                                    <option value="web">Web Development</option>
-                                    <option value="mobile">Mobile Development</option>
-                                    <option value="ai">AI & ML Solutions</option>
-                                    <option value="uiux">UI/UX Design</option>
-                                    <option value="iot">Internet of Things</option>
+                                    <option value="ai-apps">AI-Powered Applications</option>
+                                    <option value="ml">Machine Learning Models</option>
+                                    <option value="llmops">LLMOps & MLOps</option>
+                                    <option value="cloud">Cloud Infrastructure</option>
+                                    <option value="devops">DevOps & Automation</option>
+                                    <option value="integration">Enterprise Software Integration</option>
+                                    <option value="custom">Custom Software Development</option>
+                                    <option value="consulting">IT & AI Consulting</option>
+                                    <option value="voice">Voice & Conversational AI</option>
+                                    <option value="data">Data Engineering & Analytics</option>
+                                    <option value="governance">AI Security & Governance</option>
+                                    <option value="support">Technical Support & Maintenance</option>
                                     <option value="enterprise-brain">Enterprise Brain</option>
                                 </select>
                             </div>
@@ -607,7 +869,7 @@
                             <span class="logo-tagline">Techserve</span>
                         </div>
                     </div>
-                    <p>Empowering enterprises with AI-driven technology solutions. Building the future of intelligent business.</p>
+                    <p>B2B AI solutions, custom software and IT consulting. We design, build, deploy and maintain AI for enterprises worldwide.</p>
                 </div>
                 <div class="footer-nav">
                     <div class="footer-col">
@@ -619,10 +881,10 @@
                     </div>
                     <div class="footer-col">
                         <h4>Services</h4>
-                        <a href="#services">Cloud Computing</a>
-                        <a href="#services">Web Development</a>
-                        <a href="#services">Mobile Development</a>
-                        <a href="#services">AI & ML Solutions</a>
+                        <a href="#services">AI-Powered Applications</a>
+                        <a href="#services">Machine Learning</a>
+                        <a href="#services">LLMOps & DevOps</a>
+                        <a href="#services">Cloud & Integration</a>
                     </div>
                     <div class="footer-col">
                         <h4>Products</h4>
@@ -642,6 +904,7 @@
         </div>
     </footer>
 
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
     <script src="script.js"></script>
 </body>
 </html>
