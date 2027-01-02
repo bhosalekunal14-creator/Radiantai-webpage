@@ -2022,3 +2022,20 @@ a {
     .to-top { right: 22px; bottom: 90px; }
 }
 .faq-item.rw-flash { box-shadow: 0 0 0 3px rgba(6,182,212,.6), 0 8px 30px rgba(99,102,241,.25); }
+
+/* ===== CloudOrbit platform modules ===== */
+.co-platform { margin-bottom: 56px; }
+.co-platform-head { text-align: center; max-width: 760px; margin: 0 auto 28px; }
+.co-platform-head h3 { color: #fff; margin-bottom: 8px; }
+.co-platform-head p { color: var(--text-light); }
+.co-modules { margin-bottom: 28px; }
+.co-new { padding: 24px 28px; border-radius: var(--radius); background: var(--dark-card); border: 1px solid var(--border-dark); }
+.co-new h4 { color: #fff; margin-bottom: 12px; }
+.co-new ul { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 28px; margin: 0; padding: 0; }
+.co-new li { color: var(--text-light); font-size: .9rem; padding-left: 18px; position: relative; }
+.co-new li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.co-new li strong { color: #fff; }
+@media (max-width: 900px) { .co-new ul { grid-template-columns: 1fr; } }
+.co-modules .ais-card { background: var(--dark-card); border-color: var(--border-dark); }
+.co-modules .ais-card h4 { color: #fff; }
+.co-modules .ais-card p { color: var(--text-light); }

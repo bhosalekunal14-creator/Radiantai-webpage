@@ -547,7 +547,7 @@ document.querySelectorAll('.faq-item, .brain-stat, .highlight-item, .chat-window
             img.alt = 'CloudOrbit ' + t.textContent.trim() + ' screen';
         }));
     }
-    document.querySelectorAll('.cs-point, .cs-step, .cs-rec, .shot-gallery, .ais-card, .ais-layer, .ais-flow, .spot-card').forEach(el => {
+    document.querySelectorAll('.cs-point, .co-platform .ais-card, .co-new, .cs-step, .cs-rec, .shot-gallery, .ais-card, .ais-layer, .ais-flow, .spot-card').forEach(el => {
         el.classList.add('fade-in');
         observer.observe(el);
     });
@@ -648,7 +648,7 @@ document.querySelectorAll('.faq-item, .brain-stat, .highlight-item, .chat-window
         { k: ['hello', 'hi', 'hey', 'namaste'], a: 'Hello! 👋 I can tell you about our AI services, the Enterprise Brain, CloudOrbit, AI Security, or help you book a call.' },
         { k: ['service', 'offer', 'what do you do', 'capabilit'], a: 'We design, build, deploy and maintain AI for businesses:\n• AI-powered applications and ML models\n• LLMOps, cloud infrastructure and DevOps\n• Enterprise software integration and automation\n• Custom software and IT & AI consulting\n• Ongoing technical support', link: ['#services', 'See all 12 services'] },
         { k: ['enterprise brain', 'brain', 'knowledge', 'rag', 'document', 'search'], a: 'The Enterprise Brain ingests your documents in any format. Agents then plan, retrieve, validate and act, and every answer cites its source page. It also flags documents that contradict each other.', link: ['#enterprise-brain', 'Explore Enterprise Brain'] },
-        { k: ['cloudorbit', 'compliance', 'posture', 'cis', 'iso', 'soc', 'pci', 'dpdp', 'rbi', 'aws', 'azure', 'gcp', 'misconfig', 'vulnerab'], a: 'CloudOrbit scans AWS, Azure and GCP against CIS, ISO 27001, PCI DSS, SOC 2, DPDP and RBI controls. Every finding comes with a prioritized fix and setup steps, and the CISO Agent explains results in plain language.', link: ['#cloud-security', 'Explore CloudOrbit'] },
+        { k: ['cloudorbit', 'tagmaster', 'tagging', 'finops', 'billing', 'compliance', 'posture', 'cis', 'iso', 'soc', 'pci', 'dpdp', 'rbi', 'aws', 'azure', 'gcp', 'misconfig', 'vulnerab'], a: 'CloudOrbit scans AWS, Azure and GCP against CIS, ISO 27001, PCI DSS, SOC 2, DPDP, RBI and ISO 42001 controls. Every finding comes with a prioritized fix and setup steps, and the CISO Agent explains results in plain language. It also includes multi-cloud monitoring with an on-prem agent, cost management, TagMaster tag governance and LLMOps.', link: ['#cloud-security', 'Explore CloudOrbit'] },
         { k: ['ai security', 'prompt injection', 'jailbreak', 'leak', 'guardrail', 'red team', 'red-team', 'owasp', 'attack'], a: 'Our AI Security product protects LLM apps, RAG pipelines and agents from prompt injection, data leakage and agent abuse. It combines red-team testing before launch with runtime guardrails and audit trails.', link: ['#ai-security', 'Explore AI Security'] },
         { k: ['llmops', 'mlops', 'deploy', 'devops', 'kubernetes', 'pipeline', 'monitor'], a: 'We ship AI to production with DevOps and LLMOps pipelines: evaluation, versioning, containerized deployment, monitoring and cost control. After launch we keep improving and supporting it.' },
         { k: ['integrat', 'erp', 'crm', 'sap', 'salesforce', 'legacy', 'api'], a: 'Yes. We connect AI to ERP, CRM, data platforms and legacy systems through APIs and middleware, so it fits into the tools your teams already use.' },
